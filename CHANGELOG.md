@@ -4,33 +4,25 @@ All notable changes to **Nythera Nightcode** are documented here.
 
 ---
 
+## [2.2.1] - 2026-12-03
+
+### Changed
+
+- Rewrote README to focus on technical notes, installation, and editor settings
+- Cleaned up changelog formatting
+
+---
+
 ## [2.2.0] - 2026-05-18
 
 ### Added
 
-* Added dedicated TOML syntax highlighting support
-* Added TOML table and array header highlighting
-* Added TOML key highlighting
-* Added TOML string highlighting
-* Added TOML numeric, boolean, date, and time highlighting
-* Added TOML punctuation highlighting
-* Added Rust macro highlighting with italicized cool-blue styling
+- TOML syntax highlighting (tables, array headers, keys, strings, numbers, booleans, dates, and punctuation)
+- Rust macro highlighting (`italic` cool-blue)
 
 ### Changed
 
-* Expanded semantic token color coverage for:
-
-  * keywords
-  * strings
-  * numbers
-  * operators
-  * comments
-  * decorators
-  * properties
-
-### Notes
-
-* Focused on improving semantic consistency while preserving Nythera Nightcode’s restrained palette and low-fatigue readability
+- Expanded semantic token coverage for keywords, strings, numbers, operators, comments, decorators, and properties
 
 ---
 
@@ -38,9 +30,8 @@ All notable changes to **Nythera Nightcode** are documented here.
 
 ### Changed
 
-* Refined color tuning for better consistency across UI and syntax
-* Updated documentation
-* Added header logo and visual updates to README
+- Adjusted UI and syntax colors for consistency
+- Added header logo and updated README previews
 
 ---
 
@@ -48,8 +39,7 @@ All notable changes to **Nythera Nightcode** are documented here.
 
 ### Changed
 
-* Updated extension icon
-* Refined documentation for clarity
+- Updated extension icon and README
 
 ---
 
@@ -57,7 +47,7 @@ All notable changes to **Nythera Nightcode** are documented here.
 
 ### Changed
 
-* Minor documentation refinement
+- Minor README edits
 
 ---
 
@@ -65,10 +55,9 @@ All notable changes to **Nythera Nightcode** are documented here.
 
 ### Changed
 
-* Renamed theme to **Nythera Nightcode**
-* Rebalanced color palette for better harmony across UI and syntax
-* Improved contrast tuning for clearer readability
-* Updated branding, preview assets, and repository structure
+- Renamed theme to **Nythera Nightcode**
+- Rebalanced UI and syntax contrast
+- Updated repository structure and preview assets
 
 ---
 
@@ -76,10 +65,4 @@ All notable changes to **Nythera Nightcode** are documented here.
 
 ### Added
 
-* Initial release of the theme (previously under a different name)
-* Core dark UI structure and base color system
-
-### Notes
-
-* Focused on balancing clarity and visual comfort
-* Designed for stable appearance across multiple languages
+- Initial release with `#0f161f` workbench base and dimmed syntax palette
