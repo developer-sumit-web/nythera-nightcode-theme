@@ -1,15 +1,17 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/developer-sumit-web/nythera-nightcode-theme/main/nythera-nightcode.png" width="96" height="96" alt="Nythera Nightcode" />
-  <h1>Nythera Nightcode</h1>
+  <img src="https://github.com/developer-sumit-web/nythera-nightcode-theme/raw/main/nythera-nightcode.png" width="128" height="128" alt="Nythera Nightcode Icon">
+
+  <img src="https://raw.githubusercontent.com/developer-sumit-web/nythera-nightcode-assets/main/Nythera-Nightcode-Header.png" alt="Nythera-Nightcode-Header">
+
   <p>A dark theme built for myself.</p>
+
+  <img src="https://raw.githubusercontent.com/developer-sumit-web/nythera-nightcode-assets/main/preview-main.png" alt="Nythera Nightcode Preview">
   <p>
     <a href="https://marketplace.visualstudio.com/items?itemName=sumit-dev.nythera-nightcode">Marketplace</a> ·
     <a href="https://github.com/developer-sumit-web/nythera-nightcode-assets">More Screenshots</a> ·
     <a href="https://github.com/developer-sumit-web/nythera-nightcode-theme/issues">Issues</a>
   </p>
-  <img src="https://raw.githubusercontent.com/developer-sumit-web/nythera-nightcode-assets/main/preview-main.png" alt="Preview" />
 </div>
-
 ---
 
 ### Notes

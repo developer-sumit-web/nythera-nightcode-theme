@@ -2,7 +2,7 @@
   "name": "nythera-nightcode",
   "displayName": "Nythera Nightcode",
   "description": "A dimmed dark theme for VS Code focused on clear syntax and balanced contrast.",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "publisher": "sumit-dev",
   "icon": "nythera-nightcode.png",
   "license": "MIT",
